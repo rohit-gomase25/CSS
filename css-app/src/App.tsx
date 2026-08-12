@@ -1,7 +1,7 @@
-import Holdings from "./holdings";
+import Holdings from "./Holdings";
 
 function App() {
-  <h1>Holdings</h1>
+  
   return <Holdings />;
 }
 
